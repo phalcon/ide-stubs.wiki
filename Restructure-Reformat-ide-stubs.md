@@ -9,42 +9,51 @@ Tasks per component:
 -- Public methods (sorted alphabetically)
 -- Protected methods (sorted alphabetically)
 
-| Component   | Status          | Completed On |
-|-------------|-----------------|--------------|
-| Acl         |                 |              |
-| Annotations |                 |              |
-| Application |                 |              |
-| Assets      |                 |              |
-| Cache       |                 |              |
-| Cli         |                 |              |
-| Config      |                 |              |
-| Crypt       |                 |              |
-| Db          |                 |              |
-| Debug       |                 |              |
-| Di          |                 |              |
-| Dispatcher  |                 |              |
-| Escaper     |                 |              |
-| Events      |                 |              |
-| Exception   |                 |              |
-| Factory     |                 |              |
-| Filter      |                 |              |
-| Flash       |                 |              |
-| Forms       |                 |              |
-| Http        |                 |              |
-| Image       |                 |              |
-| Kernel      |                 |              |
-| Loader      |                 |              |
-| Logger      |                 |              |
-| Mvc         |                 |              |
-| Paginator   | Completed       | 2018-09-20   |
-| Queue       |                 |              |
-| Registry    | Ongoing - `Q`   |              |
-| Security    |                 |              |
-| Session     |                 |              |
-| Tag         |                 |              |
-| Translate   |                 |              |
-| Validation  |                 |              |
-| Version     | Completed       | 2018-09-18   |
+#### To work on
+| Component   | Completed On |
+|-------------|--------------|
+| Acl         |              |
+| Annotations |              |
+| Application |              |
+| Assets      |              |
+| Cache       |              |
+| Cli         |              |
+| Config      |              |
+| Crypt       |              |
+| Db          |              |
+| Debug       |              |
+| Di          |              |
+| Dispatcher  |              |
+| Escaper     |              |
+| Events      |              |
+| Exception   |              |
+| Factory     |              |
+| Filter      |              |
+| Flash       |              |
+| Forms       |              |
+| Http        |              |
+| Image       |              |
+| Kernel      |              |
+| Logger      |              |
+| Mvc         |              |
+| Queue       |              |
+| Security    |              |
+| Session     |              |
+| Tag         |              |
+| Translate   |              |
+| Validation  |              |
+
+#### Needs review
+| Component   | Completed On |
+|-------------|--------------|
+| Registry    |              |
+
+#### Completed
+| Component   | Completed On |
+|-------------|--------------|
+| Loader      | 2018-09-20   |
+| Paginator   | 2018-09-20   |
+| Version     | 2018-09-18   |
  
 #### Registry
 - The documentation states that the component implements JsonSerializable and Serializable but cannot see in the code
