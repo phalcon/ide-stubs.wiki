@@ -25,7 +25,6 @@ Tasks per component:
 | Di          |              |
 | Dispatcher  |              |
 | Escaper     |              |
-| Events      |              |
 | Exception   |              |
 | Factory     |              |
 | Filter      |              |
@@ -46,6 +45,7 @@ Tasks per component:
 #### Needs review
 | Component   | Completed On |
 |-------------|--------------|
+| Events      |              |
 | Registry    |              |
 
 #### Completed
@@ -53,8 +53,12 @@ Tasks per component:
 |-------------|--------------|
 | Loader      | 2018-09-20   |
 | Paginator   | 2018-09-20   |
+| Text        | 2018-09-20   |
 | Version     | 2018-09-18   |
  
 #### Registry
 - The documentation states that the component implements JsonSerializable and Serializable but cannot see in the code
 - `valid()` and `current()` are not declared as `final`
+
+#### Events
+- `ManagerInterface` has different signature for `attach` and `fire` compared to `Manager`
