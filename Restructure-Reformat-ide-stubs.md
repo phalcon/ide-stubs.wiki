@@ -36,7 +36,7 @@ Tasks per component:
 | Loader      |                 |              |
 | Logger      |                 |              |
 | Mvc         |                 |              |
-| Paginator   |                 |              |
+| Paginator   | Completed       | 2018-09-20   |
 | Queue       |                 |              |
 | Registry    | Ongoing - `Q`   |              |
 | Security    |                 |              |
