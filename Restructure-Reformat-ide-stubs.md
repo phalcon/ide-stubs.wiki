@@ -24,7 +24,6 @@ Tasks per component:
 | Debug       |              |
 | Di          |              |
 | Dispatcher  |              |
-| Escaper     |              |
 | Exception   |              |
 | Factory     |              |
 | Filter      |              |
@@ -46,6 +45,7 @@ Tasks per component:
 | Component   | Completed On |
 |-------------|--------------|
 | Events      |              |
+| Escaper     |              |
 | Registry    |              |
 
 #### Completed
@@ -56,9 +56,13 @@ Tasks per component:
 | Text        | 2018-09-20   |
 | Version     | 2018-09-18   |
  
+#### Escaper
+- `_htmlEscapeMap` property does not seem to be used anywhere
+
+#### Events
+- `ManagerInterface` has different signature for `attach` and `fire` compared to `Manager`
+
 #### Registry
 - The documentation states that the component implements JsonSerializable and Serializable but cannot see in the code
 - `valid()` and `current()` are not declared as `final`
 
-#### Events
-- `ManagerInterface` has different signature for `attach` and `fire` compared to `Manager`
